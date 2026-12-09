@@ -1,0 +1,17 @@
+{
+  "name": "DevPulse OpenAPI Diff Studio",
+  "short_name": "OpenAPI Diff Studio",
+  "description": "Zero-Upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook Payload Breaking-Change Diff Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

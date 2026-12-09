@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; connect-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <title>Zero-Upload Privacy Policy — DevPulse OpenAPI Diff Studio</title>
+  <meta name="description" content="Strict zero-upload, zero-telemetry privacy policy enforced by CSP default-src &#x27;none&#x27; and connect-src &#x27;none&#x27; on DevPulse OpenAPI Diff Studio.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://allengoldon.github.io/openapi-diff-studio/privacy/">
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Zero-Upload Privacy Policy — DevPulse OpenAPI Diff Studio", "url": "https://allengoldon.github.io/openapi-diff-studio/privacy/", "description": "Strict zero-upload, zero-telemetry privacy policy enforced by CSP default-src 'none' and connect-src 'none' on DevPulse OpenAPI Diff Studio."}</script>
+</head>
+<body data-tool-page="info">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../" class="brand">
+        <img src="../assets/icon.svg" alt="DevPulse OpenAPI Diff Studio icon">
+        <span>DevPulse OpenAPI Diff Studio</span>
+        <span class="brand-badge">connect-src 'none'</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../">Diff Studio</a>
+        <a href="../tools/openapi-breaking-diff/">OpenAPI Diff</a>
+        <a href="../tools/json-schema-webhook-diff/">JSON Schema &amp; Webhook</a>
+        <a href="../tools/ci-cd-mcp-automation/">24/7 CI/CD &amp; MCP</a>
+        <a href="../about/">About</a>
+        <a href="./" class="active">Privacy</a>
+        <a href="../contact/">Contact</a>
+        <button id="themeToggleBtn" class="btn btn-sm" type="button">Dark Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+  <section class="hero">
+    <h1>Zero-Upload Privacy Policy</h1>
+    <p>Your API specifications, internal JSON Schemas, and production webhook payloads never leave your browser tab.</p>
+  </section>
+  <section class="card">
+    <h2 class="pane-title">Technical Guarantees</h2>
+    <ul>
+      <li><strong>Strict Content Security Policy:</strong> <code>default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'</code>.</li>
+      <li><strong>Zero Outbound Connections:</strong> No <code>fetch()</code>, <code>XMLHttpRequest</code>, <code>navigator.sendBeacon()</code>, or WebSocket calls exist anywhere in the codebase.</li>
+      <li><strong>Local Storage Only for UI Theme:</strong> Only your Light/Dark theme preference is stored in <code>localStorage</code>; pasted API specs and payloads remain strictly ephemeral in memory.</li>
+      <li><strong>Auditable Open Source:</strong> Inspect the full source on <a href="https://github.com/allengoldon/openapi-diff-studio" target="_blank" rel="noopener noreferrer">GitHub</a>.</li>
+    </ul>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Built by <strong>DevPulse Labs</strong> · Strict CSP <code>default-src 'none'; connect-src 'none'</code> · Zero uploads, zero tracking.</span>
+      <div class="btn-group">
+        <a href="./">Zero-Upload Privacy</a>
+        <a href="https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro" target="_blank" rel="sponsored noopener noreferrer">Chrome Ext #4 Pro</a>
+        <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">Apify Flagship #1</a>
+        <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99/$149)</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastMsg" class="toast hidden" role="status" aria-live="polite"></div>
+  <script src="../assets/diff-engine.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

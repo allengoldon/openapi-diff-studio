@@ -1,0 +1,15 @@
+# DevPulse OpenAPI Diff Studio
+
+> Zero-Upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook Payload Breaking-Change Diff Studio. 100% browser-local execution with strict default-src 'none'; connect-src 'none' CSP.
+
+## Interactive Zero-Upload Tools
+
+- [OpenAPI 3.x & Swagger 2.0 Breaking-Change Checker](https://allengoldon.github.io/openapi-diff-studio/tools/openapi-breaking-diff/): Detect endpoint removals, new required parameters/fields, enum narrowing, and response property deletions.
+- [JSON Schema & Webhook Payload Diff](https://allengoldon.github.io/openapi-diff-studio/tools/json-schema-webhook-diff/): Compare Draft-07/2020-12 JSON Schemas or live webhook payloads with volatile key filtering and BREAKING-CHANGES.md export.
+- [24/7 CI/CD & MCP Automation Guide](https://allengoldon.github.io/openapi-diff-studio/tools/ci-cd-mcp-automation/): Ready-to-copy Hosted MCP config and GitHub Actions workflow.
+
+## Commercial DevPulse Ecosystem
+
+- [OpenAPI & Payload Diff Inspector Pro Chrome Extension ($19/$49)](https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro): Capture live Swagger UI/Redoc/network JSON in Chrome tabs + white-label PDF briefings.
+- [API Changelog & Breaking Monitor MCP (Apify Flagship #1)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 cloud monitor for OpenAPI specs, GitHub Releases, and RSS/HTML changelogs.
+- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all DevPulse kits + Unified Runner + All Apify MCP bridges.

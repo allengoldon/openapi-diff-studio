@@ -1,0 +1,117 @@
+{
+  "site": {
+    "name": "DevPulse OpenAPI Diff Studio",
+    "short_name": "OpenAPI Diff Studio",
+    "tagline": "Zero-Upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook Payload Breaking-Change Diff Studio",
+    "base_url": "https://allengoldon.github.io/openapi-diff-studio",
+    "repo_url": "https://github.com/allengoldon/openapi-diff-studio",
+    "author": "DevPulse Labs",
+    "apify_publisher": "devpulse_labs",
+    "apify_profile_url": "https://apify.com/devpulse_labs",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "featured_products": [
+    {
+      "id": "openapi-payload-diff-inspector-pro",
+      "badge": "Chrome Extension #4 · Pro ($19/$49)",
+      "title": "OpenAPI & Payload Diff Inspector Chrome Extension",
+      "description": "Capture live Swagger UI, Redoc, or network JSON right inside Chrome tabs (connect-src 'none'), plus white-label HTML/PDF breaking-change briefings and custom release templates.",
+      "url": "https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro",
+      "cta_label": "Get Chrome Extension Pro ($19 / $49) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "api-changelog-breaking-monitor",
+      "badge": "Flagship Apify Actor #1 + Hosted MCP",
+      "title": "API Changelog & Breaking Monitor MCP",
+      "description": "Automate 24/7 OpenAPI/Swagger AST diffing, GitHub Releases, RSS/Atom, and HTML changelog monitoring with ETag/304 caching and Hosted MCP for Claude, Cursor & CI/CD.",
+      "url": "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor",
+      "github_url": "https://github.com/allengoldon/api-changelog-breaking-monitor",
+      "cta_label": "Run Apify Flagship #1 on Cloud →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devpulse-all-access-bundle",
+      "badge": "Flagship Bundle · Save 60%+ ($99/$149)",
+      "title": "DevPulse All-Access B2B & MCP Bundle",
+      "description": "Unlock all DevPulse developer & security kits (OpsGuard, MCP Production Starter Kit, AI GEO Agency Kit, DevSecOps Evidence Pack) + Unified Runner + All Apify MCP bridges.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
+      "cta_label": "Get All-Access Bundle ($99 / $149) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "competitor-changelog-monitor-kit",
+      "badge": "CLI + GitHub Actions Kit ($29/$59)",
+      "title": "Competitor Changelog & API Release Radar Kit",
+      "description": "Zero-dependency Python 3.9+ OpenAPI semantic diff & release digest CLI with $0/mo GitHub Actions daily monitor workflows and PMM/DevRel battlecards.",
+      "url": "https://havsoul.gumroad.com/l/competitor-changelog-monitor-kit",
+      "cta_label": "Get API Radar CLI Kit ($29 / $59) →",
+      "rel": "sponsored noopener noreferrer"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "openapi-breaking-diff",
+      "tab_id": "openapi",
+      "default_mode": "openapi",
+      "nav_label": "OpenAPI 3.x / Swagger Diff",
+      "seo_title": "OpenAPI 3.x & Swagger 2.0 Breaking-Change Checker (Zero-Upload)",
+      "h1": "OpenAPI 3.x & Swagger 2.0 Breaking-Change Checker",
+      "description": "Compare two OpenAPI 3.x or Swagger 2.0 JSON/YAML specifications locally in your browser to detect deleted endpoints, new required parameters, enum narrowing, and removed response fields.",
+      "intro": "Paste two OpenAPI 3.0/3.1 or Swagger 2.0 specs below or load local files. All $ref resolution, allOf merging, and breaking-change rules execute 100% locally in JavaScript with connect-src 'none'."
+    },
+    {
+      "slug": "json-schema-webhook-diff",
+      "tab_id": "schema_webhook",
+      "default_mode": "json_schema",
+      "nav_label": "JSON Schema & Webhook Diff",
+      "seo_title": "JSON Schema & Webhook Payload Diff Checker (Zero-Upload)",
+      "h1": "JSON Schema & Webhook Payload Breaking-Change Diff",
+      "description": "Diff standalone JSON Schema (Draft-07 / 2020-12) contracts or live webhook JSON payloads in-browser with volatile key filtering and downloadable Markdown reports.",
+      "intro": "Validate contract evolution across JSON Schemas ($defs/definitions $ref, required fields, enum narrowing, bounds tightening) or compare live webhook payloads while ignoring volatile timestamps and trace IDs."
+    },
+    {
+      "slug": "ci-cd-mcp-automation",
+      "tab_id": "automation",
+      "default_mode": "openapi",
+      "nav_label": "24/7 CI/CD & MCP Monitor",
+      "seo_title": "Automate 24/7 OpenAPI & API Changelog Monitoring via Apify MCP & Chrome Extension",
+      "h1": "Upgrade from Manual Diffs to 24/7 CI/CD & MCP Monitoring",
+      "description": "Connect DevPulse API Changelog & Breaking Monitor MCP to Claude, Cursor, Windsurf, or GitHub Actions, or capture live specs in-tab with the Chrome Extension.",
+      "intro": "Manual browser checks are ideal for pre-release PR reviews. When you need continuous monitoring across vendor APIs, GitHub Releases, and CI pipelines, pair this studio with our Chrome Extension #4, Apify Flagship #1, and DevPulse All-Access Bundle."
+    }
+  ],
+  "sister_sites": [
+    {
+      "name": "DevPulse MCP Config Studio",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "summary": "Zero-upload multi-client MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline."
+    },
+    {
+      "name": "DevPulse GEO Tools",
+      "url": "https://allengoldon.github.io/llms-txt-geo-tools/",
+      "summary": "Zero-upload llms.txt generator, 14-bot AI robots.txt policy builder, and Schema.org @graph validator."
+    },
+    {
+      "name": "ZeroUpload Micro-Tools Hub",
+      "url": "https://allengoldon.github.io/zeroupload-micro-tools/",
+      "summary": "6 privacy-first browser suites: JSON/CSV/Diff, Cron simulator, Regex extractor, Canvas compressor, PDF builder, and JWT decoder."
+    },
+    {
+      "name": "DevPulse Tools",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "In-browser e-commerce margin/VAT calculator (EN/JA/DE), CSV/JSON/Markdown converter, local CSV auditor, and Cron/Regex lab."
+    },
+    {
+      "name": "MarginLedger Tools",
+      "url": "https://allengoldon.github.io/marginledger-tools/",
+      "summary": "Client-side cross-border landed cost, VAT/duty, dimensional weight, FBA/Shopify net margin, and multi-currency SKU matrix."
+    },
+    {
+      "name": "DevPulse Extension Privacy Hub",
+      "url": "https://allengoldon.github.io/devpulse-privacy-pages/",
+      "summary": "Zero-telemetry privacy documentation (connect-src 'none') for DevPulse Labs local-first Chrome MV3 extensions."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# DevPulse OpenAPI Diff Studio — AI Search & Crawler Policy
+# LLMs index: https://allengoldon.github.io/openapi-diff-studio/llms.txt
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://allengoldon.github.io/openapi-diff-studio/sitemap.xml
