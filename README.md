@@ -14,7 +14,7 @@
 
 ## DevPulse Ecosystem Upgrade Path
 
-- **Chrome Extension #4 Pro ($19 / $49)**: [OpenAPI & Payload Diff Inspector Pro](https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro) — capture live Swagger UI / Redoc / network JSON in browser tabs + white-label PDF/HTML briefings.
+- **VS Code & OpenAPI Pro Kit ($29 / $59)**: [DevPulse MCP & OpenAPI Guardian Pro](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro) — OpenAPI 3.x breaking-change diagnostics, CSP A+-F remediation packs, 24 MCP presets, and SARIF/HTML PR dossiers.
 - **Apify Flagship #1 (24/7 Cloud & Hosted MCP)**: [API Changelog & Breaking Monitor MCP](https://apify.com/devpulse_labs/api-changelog-breaking-monitor) ([Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor) · [GitHub](https://github.com/allengoldon/api-changelog-breaking-monitor)).
 - **DevPulse All-Access Bundle ($99 Solo / $149 Agency)**: [All-Access B2B & MCP Bundle](https://havsoul.gumroad.com/l/devpulse-all-access-bundle).
 

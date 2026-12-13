@@ -365,7 +365,7 @@ def render_shell(
       <span>Built by <strong>{html.escape(site['author'])}</strong> · Strict CSP <code>default-src 'none'; connect-src 'none'</code> · Zero uploads, zero tracking.</span>
       <div class="btn-group">
         <a href="{html.escape(privacy_href)}">Zero-Upload Privacy</a>
-        <a href="https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro" target="_blank" rel="sponsored noopener noreferrer">Chrome Ext #4 Pro</a>
+        <a href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="sponsored noopener noreferrer">Guardian Pro ($29/$59)</a>
         <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">Apify Flagship #1</a>
         <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99/$149)</a>
       </div>
@@ -442,13 +442,13 @@ jobs:
       </div>
     </article>
     <article class="card">
-      <span class="pill">CI/CD &amp; Browser Tab Capture</span>
-      <h2 class="pane-title mt-xs">Automated PR Gate + Chrome Extension #4 Live Tab Inspector</h2>
-      <p class="muted-small">Block breaking API PRs automatically in GitHub Actions, or capture live Swagger UI / Redoc specs directly in Chrome with Pro white-label PDF briefings.</p>
+      <span class="pill">CI/CD &amp; IDE Pro Guardrails</span>
+      <h2 class="pane-title mt-xs">Automated PR Gate + DevPulse OpenAPI Guardian Pro</h2>
+      <p class="muted-small">Block breaking API PRs automatically in GitHub Actions, or enforce OpenAPI 3.x diffs, CSP A+-F grading, and SARIF dossiers directly inside VS Code, Cursor &amp; Windsurf.</p>
       <pre id="ghActionCode" class="code-block mt-sm">{html.escape(gha_snippet)}</pre>
       <div class="btn-group mt-sm">
         <button id="copyGhActionBtn" class="btn btn-sm" type="button">Copy GitHub Action</button>
-        <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro" target="_blank" rel="sponsored noopener noreferrer">Get Chrome Ext #4 Pro ($19/$49) →</a>
+        <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="sponsored noopener noreferrer">Get Guardian Pro ($29/$59) →</a>
         <a class="btn btn-sm" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99/$149) →</a>
       </div>
     </article>
@@ -493,7 +493,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
     </article>
     <article class="card">
       <h2 class="pane-title">3. Seamless Upgrade Path</h2>
-      <p class="muted-small">Move effortlessly from manual browser diffs to our <a href="https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro" target="_blank" rel="sponsored noopener noreferrer">Chrome Extension #4 Pro</a>, <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">Apify Flagship #1 MCP</a>, or the <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">DevPulse All-Access Bundle ($99/$149)</a>.</p>
+      <p class="muted-small">Move effortlessly from manual browser diffs to <a href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="sponsored noopener noreferrer">DevPulse Guardian Pro ($29/$59)</a>, <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">Apify Flagship #1 MCP</a>, or the <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">DevPulse All-Access Bundle ($99/$149)</a>.</p>
     </article>
   </section>""",
                     render_ctas_section(cfg["featured_products"]),
@@ -519,7 +519,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
         },
         "contact": {
             "title": f"Contact & Commercial Licensing — {site['name']}",
-            "description": "Open issues on GitHub, upgrade to Chrome Extension #4 Pro, run Apify Flagship #1 MCP, or license the DevPulse All-Access Bundle.",
+            "description": "Open issues on GitHub, upgrade to DevPulse Guardian Pro, run Apify Flagship #1 MCP, or license the DevPulse All-Access Bundle.",
             "body": "\n".join(
                 [
                     """  <section class="hero">
@@ -530,7 +530,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
     <h2 class="pane-title">Direct Channels</h2>
     <ul>
       <li><strong>Bug Reports &amp; Feature Requests:</strong> <a href="https://github.com/allengoldon/openapi-diff-studio/issues" target="_blank" rel="noopener noreferrer">allengoldon/openapi-diff-studio Issues</a></li>
-      <li><strong>Chrome Extension #4 Pro ($19/$49):</strong> <a href="https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro" target="_blank" rel="sponsored noopener noreferrer">OpenAPI &amp; Payload Diff Inspector Pro</a></li>
+      <li><strong>DevPulse Guardian Pro ($29/$59):</strong> <a href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="sponsored noopener noreferrer">DevPulse MCP &amp; OpenAPI Guardian Pro</a></li>
       <li><strong>Apify Flagship #1 Cloud &amp; MCP:</strong> <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer">api-changelog-breaking-monitor</a></li>
       <li><strong>All-Access B2B &amp; MCP Bundle ($99/$149):</strong> <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">DevPulse All-Access Bundle</a></li>
     </ul>
@@ -737,9 +737,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         f"- [JSON Schema & Webhook Payload Diff]({base_url}/tools/json-schema-webhook-diff/): Compare Draft-07/2020-12 JSON Schemas or live webhook payloads with volatile key filtering and BREAKING-CHANGES.md export.\n"
         f"- [24/7 CI/CD & MCP Automation Guide]({base_url}/tools/ci-cd-mcp-automation/): Ready-to-copy Hosted MCP config and GitHub Actions workflow.\n\n"
         "## Commercial DevPulse Ecosystem\n\n"
-        "- [OpenAPI & Payload Diff Inspector Pro Chrome Extension ($19/$49)](https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro): Capture live Swagger UI/Redoc/network JSON in Chrome tabs + white-label PDF briefings.\n"
+        "- [DevPulse MCP & OpenAPI Guardian Pro ($29/$59)](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro): VS Code/Cursor/Windsurf OpenAPI 3.x breaking-change diagnostics, CSP A+-F packs, and SARIF/HTML PR dossiers.\n"
         "- [API Changelog & Breaking Monitor MCP (Apify Flagship #1)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 cloud monitor for OpenAPI specs, GitHub Releases, and RSS/HTML changelogs.\n"
         "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all DevPulse kits + Unified Runner + All Apify MCP bridges.\n"
+        "- [DevPulse AI-Ready PR Gate (Free GitHub Action)](https://github.com/allengoldon/devpulse-ai-ready-pr-gate): Zero-dependency Python 3.9+ composite action for PR OpenAPI diffs and security headers.\n"
     )
     write_text(dist / "llms.txt", llms_content)
 

@@ -123,12 +123,12 @@ class TestOpenApiDiffStudio(unittest.TestCase):
             self.assertTrue((dist / str(icon["src"]).lstrip("./")).is_file())
 
         expected_urls = (
-            "https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro",
+            "https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro",
             "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
             "https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor",
             "https://github.com/allengoldon/api-changelog-breaking-monitor",
             "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
-            "https://havsoul.gumroad.com/l/competitor-changelog-monitor-kit",
+            "https://github.com/allengoldon/devpulse-ai-ready-pr-gate",
             "https://allengoldon.github.io/mcp-config-studio/",
             "https://allengoldon.github.io/llms-txt-geo-tools/",
         )
@@ -137,6 +137,9 @@ class TestOpenApiDiffStudio(unittest.TestCase):
         for url in expected_urls:
             self.assertIn(url, dist_index, msg=f"Missing URL {url} in dist/index.html")
             self.assertIn(url, root_index, msg=f"Missing URL {url} in root index.html")
+        for dead in ("openapi-payload-diff-inspector-pro", "competitor-changelog-monitor-kit"):
+            self.assertNotIn(dead, dist_index)
+            self.assertNotIn(dead, root_index)
 
         html_files = sorted(dist.rglob("*.html"))
         self.assertEqual(len(html_files), 8)

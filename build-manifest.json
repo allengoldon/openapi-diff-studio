@@ -1,27 +1,27 @@
 {
   "name": "DevPulse OpenAPI Diff Studio",
   "base_url": "https://allengoldon.github.io/openapi-diff-studio",
-  "built_at": "2026-12-09T06:43:46.453064+00:00",
+  "built_at": "2026-12-13T03:56:03.921759+00:00",
   "page_count": 8,
   "file_count": 18,
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "404.html": "8f2ea0660363a2e50ea793fe3a99cc61a32e2a69aa591a48955071769b9d37cd",
+    "404.html": "1a9b7713e78c57587f79a126091bf258492ca46c39760d720fa330ceda828e6b",
     "_headers": "c031a709bcb856c3231d22ab32b05d3befa23241a3ab4469760799061339a2f8",
-    "about/index.html": "28c1c940ee7da31576ad3f7962b8f7ff0910663da23564f1d8368930dd4843b3",
+    "about/index.html": "2d6f38afa676accdb1acbb514bd43217dbefde3272c3ab38a006994ac0bbd32d",
     "assets/app.js": "d1331b7090b53862409d6fdde15dbb4539183f0d957a269d9cd25f9b07b7df88",
     "assets/diff-engine.js": "58ab5d24e19823ab16a2b714e87e38ec8f11204c680003416ceb3ce2eab245f7",
     "assets/icon.svg": "74fb7c44482b818a5247b77816ca77b52054dfa1d8b2b8eec489979610900976",
     "assets/styles.css": "950abbf6927fee8db4e13b9518e3aaf4689ffc6bd4e9bcbc96367e8143d127c0",
-    "contact/index.html": "78c0775cd7d4ddeb481edf5dead8a0fe3e23cd166074a9217c4e0e30bca74b04",
-    "index.html": "37a1b6b1521f799f46391d61506462850c6a89c4a50b66e0352ecb53196d7ec4",
-    "llms.txt": "c9cf76c886f0e8c6c2d6af19411ab7421ce52d4d91375f93e340ed81ea1332dd",
+    "contact/index.html": "c0b78a7cc7d151338393dd9adcf1f788cdb80e445f4a91b78fb6610f453ab95e",
+    "index.html": "cc18a84b85ffb803e23d757b823ad292199406d967a24b3c0c4f3e1c33a2e789",
+    "llms.txt": "8f869f3723929cf4f24910725952f5f4ed89eb0e1308b3e0bd9e31266c8d85ae",
     "manifest.webmanifest": "84a5598f65dbb39a2181fc6e58b958a349bf93718b22dddf5f19d5bbe01005ce",
-    "privacy/index.html": "9fa7d97755e438d4fc4f047462b7028c4ba7389e7b32694edc2955db254363d2",
+    "privacy/index.html": "da47d4fb67719cd29826116bd0bbe68546b4240db1b5c774291d79bb5f94222c",
     "robots.txt": "bf9fe076ad940cda44a488cc6d0db6941854066823ae44d6654d0d1ac944b9b0",
     "sitemap.xml": "83fc49a796da72a58d7663cc9375e81903ab828e75b763d8d362c88f39a29408",
-    "tools/ci-cd-mcp-automation/index.html": "3c218d9efe8a424b59538606120674c009d27980ee2097a298f4f8e77f3460b4",
-    "tools/json-schema-webhook-diff/index.html": "6d7c832d6a2725beb5edfe9c7f7f721beb9b0cb879a6a8bd58db6b8991b80505",
-    "tools/openapi-breaking-diff/index.html": "c5c43262dc2a8c325e7e5dea2896aec7078753e896214e19eedbf7dd5ab81efa"
+    "tools/ci-cd-mcp-automation/index.html": "24169384af45965feef02094e1ed9fd6362731e3060e4f40b36ffa816b75503d",
+    "tools/json-schema-webhook-diff/index.html": "b22827e6fc9f2b0bd04e8dc8859cab468ffe5a896848bc31b180032ad0abdcfb",
+    "tools/openapi-breaking-diff/index.html": "2e652c4544f7e68b9cd48a1fb08e447c10e50c8722aa407b72e76621845daf19"
   }
 }

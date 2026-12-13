@@ -12,12 +12,12 @@
   },
   "featured_products": [
     {
-      "id": "openapi-payload-diff-inspector-pro",
-      "badge": "Chrome Extension #4 · Pro ($19/$49)",
-      "title": "OpenAPI & Payload Diff Inspector Chrome Extension",
-      "description": "Capture live Swagger UI, Redoc, or network JSON right inside Chrome tabs (connect-src 'none'), plus white-label HTML/PDF breaking-change briefings and custom release templates.",
-      "url": "https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro",
-      "cta_label": "Get Chrome Extension Pro ($19 / $49) →",
+      "id": "devpulse-mcp-openapi-guardian-pro",
+      "badge": "VS Code & OpenAPI Pro ($29/$59)",
+      "title": "DevPulse MCP & OpenAPI Guardian Pro",
+      "description": "Offline B2B guardian suite combining OpenAPI 3.x breaking-change diff diagnostics, CSP & HTTP security header A+-F packs, 24 MCP presets, and white-label SARIF/HTML PR dossiers.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro",
+      "cta_label": "Get DevPulse Guardian Pro ($29 / $59) →",
       "rel": "sponsored noopener noreferrer"
     },
     {
@@ -41,13 +41,13 @@
       "rel": "sponsored noopener noreferrer"
     },
     {
-      "id": "competitor-changelog-monitor-kit",
-      "badge": "CLI + GitHub Actions Kit ($29/$59)",
-      "title": "Competitor Changelog & API Release Radar Kit",
-      "description": "Zero-dependency Python 3.9+ OpenAPI semantic diff & release digest CLI with $0/mo GitHub Actions daily monitor workflows and PMM/DevRel battlecards.",
-      "url": "https://havsoul.gumroad.com/l/competitor-changelog-monitor-kit",
-      "cta_label": "Get API Radar CLI Kit ($29 / $59) →",
-      "rel": "sponsored noopener noreferrer"
+      "id": "devpulse-ai-ready-pr-gate",
+      "badge": "Free CI/CD Action + Studio",
+      "title": "DevPulse AI-Ready PR Gate (GitHub Action)",
+      "description": "Zero-dependency Python 3.9+ GitHub Composite Action running offline OpenAPI 3.x breaking-change diffs, CSP A+-F grading, llms.txt checks, and secret/SSRF scanning on every PR.",
+      "url": "https://github.com/allengoldon/devpulse-ai-ready-pr-gate",
+      "cta_label": "Use Free PR Gate Action →",
+      "rel": "noopener noreferrer"
     }
   ],
   "tools": [
@@ -78,8 +78,8 @@
       "nav_label": "24/7 CI/CD & MCP Monitor",
       "seo_title": "Automate 24/7 OpenAPI & API Changelog Monitoring via Apify MCP & Chrome Extension",
       "h1": "Upgrade from Manual Diffs to 24/7 CI/CD & MCP Monitoring",
-      "description": "Connect DevPulse API Changelog & Breaking Monitor MCP to Claude, Cursor, Windsurf, or GitHub Actions, or capture live specs in-tab with the Chrome Extension.",
-      "intro": "Manual browser checks are ideal for pre-release PR reviews. When you need continuous monitoring across vendor APIs, GitHub Releases, and CI pipelines, pair this studio with our Chrome Extension #4, Apify Flagship #1, and DevPulse All-Access Bundle."
+      "description": "Connect DevPulse API Changelog & Breaking Monitor MCP to Claude, Cursor, Windsurf, or GitHub Actions, or enforce offline PR checks with DevPulse Guardian Pro.",
+      "intro": "Manual browser checks are ideal for pre-release PR reviews. When you need continuous monitoring across vendor APIs, GitHub Releases, and CI pipelines, pair this studio with DevPulse Guardian Pro ($29/$59), Apify Flagship #1, and DevPulse All-Access Bundle."
     }
   ],
   "sister_sites": [

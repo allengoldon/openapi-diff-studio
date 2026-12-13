@@ -10,6 +10,7 @@
 
 ## Commercial DevPulse Ecosystem
 
-- [OpenAPI & Payload Diff Inspector Pro Chrome Extension ($19/$49)](https://havsoul.gumroad.com/l/openapi-payload-diff-inspector-pro): Capture live Swagger UI/Redoc/network JSON in Chrome tabs + white-label PDF briefings.
+- [DevPulse MCP & OpenAPI Guardian Pro ($29/$59)](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro): VS Code/Cursor/Windsurf OpenAPI 3.x breaking-change diagnostics, CSP A+-F packs, and SARIF/HTML PR dossiers.
 - [API Changelog & Breaking Monitor MCP (Apify Flagship #1)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 cloud monitor for OpenAPI specs, GitHub Releases, and RSS/HTML changelogs.
 - [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all DevPulse kits + Unified Runner + All Apify MCP bridges.
+- [DevPulse AI-Ready PR Gate (Free GitHub Action)](https://github.com/allengoldon/devpulse-ai-ready-pr-gate): Zero-dependency Python 3.9+ composite action for PR OpenAPI diffs and security headers.
