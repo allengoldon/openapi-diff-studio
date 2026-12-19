@@ -584,3 +584,69 @@ code {
   gap: 12px;
   flex-wrap: wrap;
 }
+
+/* DevPulse White-Label Deliverable Preview & Upgrade Banner (CSP-clean, zero inline styles) */
+.dp-wl-banner {
+  margin: 28px 0 8px;
+  padding: 20px 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.94), rgba(30, 58, 138, 0.92));
+  color: #f8fafc;
+}
+.dp-wl-kicker {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.18);
+  color: #7dd3fc;
+  margin-bottom: 8px;
+}
+.dp-wl-title {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  color: #ffffff;
+}
+.dp-wl-desc {
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+.dp-wl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.dp-wl-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.55);
+}
+.dp-wl-btn:hover {
+  border-color: #7dd3fc;
+  color: #ffffff;
+}
+.dp-wl-btn-primary {
+  background: #2563eb;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+.dp-wl-btn-primary:hover {
+  background: #1d4ed8;
+}
+@media print {
+  .dp-wl-banner { display: none; }
+}
